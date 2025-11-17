@@ -1,0 +1,52 @@
+.root {
+    -fx-background-color: #1d1d1f;
+    -fx-font-family: "Arial", "Helvetica", sans-serif; /* универсальные системные шрифты */
+        -fx-font-size: 14px; /* базовый размер текста для всего приложения */
+        -fx-text-fill: black; /* цвет текста по умолчанию */
+}
+
+.totalBalance {
+    -fx-padding: 80 0 0 0;
+    -fx-text-fill: #b2b2b2;
+    -fx-font-weight: regular;
+}
+
+.account {
+    -fx-text-fill: white;
+    -fx-padding: 0 15 40 15;
+}
+
+.button {
+    -fx-padding: 15 30; /* вертикаль 8px, горизонталь 20px */
+    -fx-background-color: #0066cc;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 25;
+    -fx-background-radius: 50px;
+    -fx-border-radius: 5;
+    -fx-effect: none; /* убираем стандартное свечение */
+    -fx-cursor: hand;
+    -fx-scale-x: 1; /* убираем уменьшение при нажатии */
+    -fx-scale-y: 1;
+}
+
+.backToMenuButton {
+    -fx-padding: 15 0 0 0;
+    -fx-background-color: none;
+}
+
+.addButton {
+    -fx-background-color: green;
+}
+
+.historyBlock {
+    -fx-background-color: white;
+    -fx-background-radius: 80px 80px 0 0;
+
+
+}
+
+.historyTitle {
+    -fx-text-fill: black;
+    -fx-padding: 25 0 0 0;
+}
